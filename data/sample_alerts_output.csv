@@ -1,0 +1,13 @@
+customer_id,company_name,industry,csm_owner,plan_tier,account_tier,risk_tier,churn_risk_score,recommended_action,last_event_date,days_since_last_activity,feature_utilization_pct,recent_logins,baseline_logins,monthly_recurring_revenue,annualized_revenue,tenure_months,engagement_decay_score,alert_date
+C-1042,Acme Corp,SaaS,Jordan Lee,enterprise,High Value,Critical,87,Urgent Outreach — Escalate to CSM Lead,2024-11-28,21,12.0,0.0,4.2,8500.00,102000.00,18.3,91.0,2024-12-19
+C-2087,RetailCo,Retail,Maria Santos,growth,Mid Market,Critical,81,Urgent Outreach — Escalate to CSM Lead,2024-12-05,14,18.5,0.5,3.8,1850.00,22200.00,9.7,85.0,2024-12-19
+C-3301,DevStudio,SaaS,Chris Park,enterprise,High Value,Critical,79,Urgent Outreach — Escalate to CSM Lead,2024-11-25,24,22.0,0.0,5.0,6200.00,74400.00,24.1,88.0,2024-12-19
+C-0578,HealthNet,Healthcare,Jordan Lee,growth,Mid Market,High,71,Schedule Executive Business Review,2024-12-10,9,28.3,1.5,4.0,2400.00,28800.00,13.5,74.0,2024-12-19
+C-1190,LogiTech LLC,Logistics,Priya Nair,starter,SMB,High,68,Schedule Executive Business Review,2024-12-08,11,35.0,1.0,3.5,350.00,4200.00,6.2,70.0,2024-12-19
+C-4402,FinEdge,Finance,Maria Santos,enterprise,High Value,High,65,Schedule Executive Business Review,2024-12-12,7,41.0,2.0,5.5,9800.00,117600.00,31.0,66.0,2024-12-19
+C-2255,EduBridge,Education,Chris Park,growth,Mid Market,High,61,Schedule Executive Business Review,2024-12-11,8,38.5,2.5,4.8,1100.00,13200.00,7.8,62.0,2024-12-19
+C-3875,MediaWave,Media,Priya Nair,starter,SMB,Medium,54,Send Personalized Usage Tips + Check-in,2024-12-14,5,45.0,3.0,4.2,249.00,2988.00,4.5,55.0,2024-12-19
+C-4450,HealthNet Pro,Healthcare,Jordan Lee,enterprise,High Value,Medium,48,Send Personalized Usage Tips + Check-in,2024-12-16,3,55.5,3.5,4.0,7200.00,86400.00,22.0,44.0,2024-12-19
+C-0991,GreenSupply,Logistics,Maria Santos,growth,Mid Market,Medium,43,Send Personalized Usage Tips + Check-in,2024-12-15,4,60.0,4.0,5.2,980.00,11760.00,11.3,40.0,2024-12-19
+C-1733,CloudBase,SaaS,Chris Park,growth,Mid Market,Medium,38,Send Personalized Usage Tips + Check-in,2024-12-17,2,62.0,4.5,5.0,1650.00,19800.00,15.7,35.0,2024-12-19
+C-2910,RealEdge,Real Estate,Priya Nair,starter,SMB,Medium,29,Send Personalized Usage Tips + Check-in,2024-12-18,1,70.0,5.0,5.5,175.00,2100.00,3.2,28.0,2024-12-19
