@@ -122,10 +122,12 @@ python python/export_alerts.py
 
 | customer_id | company | risk_tier | churn_score | last_login_days | feature_usage_pct | csm_action |
 |-------------|---------|-----------|-------------|-----------------|-------------------|------------|
-| C-1042 | Acme Corp | 🔴 Critical | 87 | 21 | 12% | Urgent Outreach |
-| C-2087 | RetailCo | 🟠 High | 71 | 14 | 28% | Schedule Check-in |
-| C-3301 | DevStudio | 🟡 Medium | 54 | 7 | 45% | Send Usage Tips |
-| C-4450 | HealthNet | 🟢 Low | 22 | 2 | 78% | No Action Needed |
+| C-1042 | Acme Corp | 🔴 Critical | 87 | 21 | 12% | Urgent Outreach — Escalate to CSM Lead |
+| C-2087 | RetailCo | 🔴 Critical | 81 | 14 | 19% | Urgent Outreach — Escalate to CSM Lead |
+| C-3301 | DevStudio | 🔴 Critical | 79 | 24 | 22% | Urgent Outreach — Escalate to CSM Lead |
+| C-0578 | HealthNet | 🟠 High | 71 | 9 | 28% | Schedule Executive Business Review |
+
+*(Top rows of [`data/sample_alerts_output.csv`](data/sample_alerts_output.csv) — 12 sample alerts in total.)*
 
 ---
 
@@ -148,8 +150,8 @@ See [`docs/architecture.md`](docs/architecture.md) for the full data flow diagra
 ## 👩‍💻 Author
 
 **Poojitha J.**  
-Senior Data Analyst | SQL · Python · Azure · Power BI  
-[LinkedIn](https://linkedin.com/in/poojithaj08) · [GitHub](https://github.com/Poojithaj08)
+Senior SAP Consultant & Data Engineer | SAP S/4HANA · SQL · Python · Snowflake  
+[LinkedIn](https://linkedin.com/in/poojithaj11) · [GitHub](https://github.com/Poojithaj08)
 
 ---
 
