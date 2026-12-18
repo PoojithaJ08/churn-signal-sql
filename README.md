@@ -10,7 +10,7 @@ Customer churn is expensive. Most churn prediction systems react **after** cance
 
 **Impact:**
 - 📉 Reduces churn by flagging at-risk accounts early enough for intervention
-- 💰 Estimated $500K+ annual revenue protection (based on ~5% churn reduction on $10M ARR)
+- 💰 Modeled estimate (illustrative, on sample data): ~$500K annual revenue protection IF a ~5% churn reduction were achieved on a $10M ARR book — not realised savings
 - 🔁 Feeds CSM (Customer Success Manager) workflows with actionable, tiered risk scores
 
 ---
